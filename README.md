@@ -1,4 +1,4 @@
-# 🚗 eBay Car Sales Data Analytics (End-to-End Pipeline)
+# 🚗 eBay Kleinanzeigen Used car Analytics (End-to-End Pipeline)
 
 ## 📌 Project Overview
 This project analyzes over **370,000 used car sales** from eBay Kleinanzeigen (Germany) to identify market trends, price depreciation, and brand popularity. 
