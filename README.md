@@ -26,7 +26,7 @@ This project demonstrates a modern data workflow using **Google Cloud Platform (
 ---
 
 ## ⚙️ Key Technical Features
-### 1. Robust Data Pipeline (V2.5)
+### 1. Robust Data Pipeline 
 Unlike a simple CSV analysis, this pipeline is designed for **Production Realism**:
 - **Data Quality Gatekeeper:** Automatically detects and drops invalid rows (e.g., `price <= 0` or `year > 2026`) before uploading.
 - **Timestamping:** Every uploaded batch is tagged with a `upload_timestamp` for version control.
